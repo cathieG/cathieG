@@ -24,6 +24,7 @@ I'm passionate about building intelligent applications, understanding how AI sys
 
 | Project | Description |
 |---|---|
+| [Google Calendar Visualizer](https://github.com/cathieG/google-calendar-visualizer) | Chrome extension that generates personalized images for calendar events. |
 | [CodeT5 Fine-Tuning](https://github.com/cathieG/CodeT5) | Fine-tuned a Transformer for generating missing Python conditional statements. |
 | [LSTM Movie Sentiment](https://github.com/cathieG/LSTM_Movie_Sentiment) | Explored sentiment classification using LSTMs and pretrained word embeddings. |
 | [N-Gram Code Completion](https://github.com/cathieG/N_Gram) | Built statistical language models for Java code completion. |
