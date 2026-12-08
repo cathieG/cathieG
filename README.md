@@ -9,7 +9,7 @@ I'm passionate about building intelligent applications, understanding how AI sys
 - 🔭 **I'm currently working on:** My academic research is on the reliability of code language models.
 - 🌱 **I'm currently learning:** Agentic AI, LLM application development, and production-ready backend engineering.
 - 👯 **I'm interested in collaborating on:** AI-powered applications and human-centered technology projects.
-- 📫 **How to reach me:** Check out my [portfolio website](https://cathygao.com).
+- 📫 **More about me:** Check out my [personal website](https://cathygao.com).
 - ⚡ **Fun fact:** I'm also a pianist, and I love arts and crafts. If I weren't in tech, my dream would be to open my own pottery studio. 🏺
 
 ### 🛠️ Tech Stack
