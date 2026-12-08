@@ -28,8 +28,5 @@ I'm passionate about building intelligent applications, understanding how AI sys
 | [LSTM Movie Sentiment](https://github.com/cathieG/LSTM_Movie_Sentiment) | Explored sentiment classification using LSTMs and pretrained word embeddings. |
 | [N-Gram Code Completion](https://github.com/cathieG/N_Gram) | Built statistical language models for Java code completion. |
 
-### 🌐 Let's Connect!
-
-🌎 **Portfolio:** [cathygao.com](https://cathygao.com)
 
 Thanks for stopping by! Feel free to explore my repositories and reach out if you're interested in similar projects. ✨
