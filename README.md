@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Ningman (Cathy) Gao! 👋
 
-<!--
-**cathieG/cathieG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science master's student at **William & Mary**, with a background in both computer science and psychology.
 
-Here are some ideas to get you started:
+I'm passionate about building intelligent applications, understanding how AI systems work, and exploring how technology can better serve people.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩🏻‍💻 A little about me
+
+- 🔭 **I'm currently working on:** My academic research is on the reliability of code language models. On my own I build AI-powered applications.
+- 🌱 **I'm currently learning:** Agentic AI, LLM application development, and production-ready backend engineering.
+- 👯 **I'm interested in collaborating on:** AI-powered applications and human-centered technology projects.
+- 📫 **How to reach me:** Check out my [portfolio website](https://cathygao.com).
+- ⚡ **Fun fact:** I'm also a pianist, and I love arts and crafts. If I weren't in tech, my dream would be to open my own pottery studio. 🏺
+
+### 🛠️ Tech Stack
+
+**Languages:** Python · JavaScript · TypeScript · Java · SQL
+
+**Machine Learning:** PyTorch · Hugging Face Transformers · scikit-learn
+
+**Development:** FastAPI · Git · Docker · PostgreSQL
+
+### 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [CodeT5 Fine-Tuning](https://github.com/cathieG/CodeT5) | Fine-tuned a Transformer for generating missing Python conditional statements. |
+| [LSTM Movie Sentiment](https://github.com/cathieG/LSTM_Movie_Sentiment) | Explored sentiment classification using LSTMs and pretrained word embeddings. |
+| [N-Gram Code Completion](https://github.com/cathieG/N_Gram) | Built statistical language models for Java code completion. |
+
+### 🌐 Let's Connect!
+
+🌎 **Portfolio:** [cathygao.com](https://cathygao.com)
+
+Thanks for stopping by! Feel free to explore my repositories and reach out if you're interested in similar projects. ✨
