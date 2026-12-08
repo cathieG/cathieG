@@ -6,7 +6,7 @@ I'm passionate about building intelligent applications, understanding how AI sys
 
 ### 👩🏻‍💻 A little about me
 
-- 🔭 **I'm currently working on:** My academic research is on the reliability of code language models. On my own I build AI-powered applications.
+- 🔭 **I'm currently working on:** My academic research is on the reliability of code language models.
 - 🌱 **I'm currently learning:** Agentic AI, LLM application development, and production-ready backend engineering.
 - 👯 **I'm interested in collaborating on:** AI-powered applications and human-centered technology projects.
 - 📫 **How to reach me:** Check out my [portfolio website](https://cathygao.com).
