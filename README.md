@@ -14,11 +14,15 @@ I'm passionate about building intelligent applications, understanding how AI sys
 
 ### 🛠️ Tech Stack
 
-**Languages:** Python · JavaScript · TypeScript · Java · SQL
+**Languages:** Python · Java · C++ · JavaScript · Bash · R
 
-**Machine Learning:** PyTorch · Hugging Face Transformers · scikit-learn
+**Generative & Agentic AI:** LangChain · LlamaIndex · RAG · Prompt Engineering · Tool Calling · Agentic Workflows · Multi-Agent Orchestration · LLM Evaluation · OpenAI API
 
-**Development:** FastAPI · Git · Docker · PostgreSQL
+**Machine Learning:** PyTorch · TensorFlow · Hugging Face Transformers · scikit-learn · LoRA · Model Fine-tuning · NumPy · Pandas
+
+**Databases & Retrieval:** ChromaDB · FAISS · SQL
+
+**Software Engineering:** FastAPI · Flask · REST APIs · Git · Docker · Linux · CUDA · HTML/CSS
 
 ### 🚀 Featured Projects
 
